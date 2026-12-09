@@ -10,10 +10,10 @@ const PRECACHE_URLS = [
   OFFLINE_URL,
   "/favicon.ico",
   "/opengraph-image.png",
-  "/icons/standard/icon-192x192.png",
-  "/icons/standard/icon-512x512.png",
-  "/icons/maskable/Variant=icon-192-maskable.png",
-  "/icons/maskable/Variant=512-maskable.png",
+  "/icons/icon-192x192.png",
+  "/icons/icon-512x512.png",
+  "/icons/icon-192x192-maskable.png",
+  "/icons/icon-512x512-maskable.png",
 ]
 
 function isSameOrigin(url) {
