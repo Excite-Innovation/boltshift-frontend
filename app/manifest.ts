@@ -2,17 +2,16 @@ import { MetadataRoute } from "next"
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Boltshift",
-    short_name: "Boltshift",
-    description:
-      "Enjoy effortless shopping as you explore and discover your favorite stores in one convenient place.",
+    name: "Sellex Shopper",
+    short_name: "Sellex Shopper",
+    description: "Enjoy effortless shopping as you explore and discover your favorite stores in one convenient place.",
     id: "/",
     scope: "/",
     start_url: "/",
     display: "standalone",
     display_override: ["minimal-ui", "fullscreen"],
     background_color: "#ffffff",
-    theme_color: "#EE2255",
+    theme_color: "#ee3355",
     categories: ["shopping", "lifestyle"],
     launch_handler: {
       client_mode: "navigate-existing",
@@ -25,7 +24,7 @@ export default function manifest(): MetadataRoute.Manifest {
         url: "/cart",
         icons: [
           {
-            src: "/icons/standard/icon-192x192.png",
+            src: "/icons/icon-192x192.png",
             sizes: "192x192",
             type: "image/png",
           },
@@ -38,7 +37,7 @@ export default function manifest(): MetadataRoute.Manifest {
         url: "/wishlist",
         icons: [
           {
-            src: "/icons/standard/icon-192x192.png",
+            src: "/icons/icon-192x192.png",
             sizes: "192x192",
             type: "image/png",
           },
@@ -51,7 +50,7 @@ export default function manifest(): MetadataRoute.Manifest {
         url: "/catalog",
         icons: [
           {
-            src: "/icons/standard/icon-192x192.png",
+            src: "/icons/icon-192x192.png",
             sizes: "192x192",
             type: "image/png",
           },
@@ -59,145 +58,170 @@ export default function manifest(): MetadataRoute.Manifest {
       },
     ],
     icons: [
-      {
-        src: "/icons/standard/icon-72x72.png",
-        sizes: "72x72",
-        type: "image/png",
-      },
-      {
-        src: "/icons/standard/icon-96x96.png",
-        sizes: "96x96",
-        type: "image/png",
-      },
-      {
-        src: "/icons/standard/icon-128x128.png",
-        sizes: "128x128",
-        type: "image/png",
-      },
-      {
-        src: "/icons/standard/icon-144x144.png",
-        sizes: "144x144",
-        type: "image/png",
-      },
-      {
-        src: "/icons/standard/icon-152x152.png",
-        sizes: "152x152",
-        type: "image/png",
-      },
-      {
-        src: "/icons/standard/icon-192x192.png",
-        sizes: "192x192",
-        type: "image/png",
-      },
-      {
-        src: "/icons/standard/icon-384x384.png",
-        sizes: "384x384",
-        type: "image/png",
-      },
-      {
-        src: "/icons/standard/icon-512x512.png",
-        sizes: "512x512",
-        type: "image/png",
-      },
-      {
-        src: "/icons/maskable/Variant=512-maskable.png",
-        sizes: "512x512",
-        type: "image/png",
-        purpose: "any",
-      },
-      {
-        src: "/icons/maskable/Variant=icon-192-maskable.png",
-        sizes: "192x192",
-        type: "image/png",
-        purpose: "any",
-      },
-      {
-        src: "/icons/apple/Variant=apple-touch-icon-120x120.png",
-        sizes: "120x120",
-        type: "image/png",
-      },
-      {
-        src: "/icons/apple/Variant=apple-touch-icon-167x167.png",
-        sizes: "167x167",
-        type: "image/png",
-      },
-      {
-        src: "/icons/apple/Variant=apple-touch-icon.png",
-        sizes: "180x180",
-        type: "image/png",
-      },
-    ],
+            {
+                src: "/icons/favicon-16x16.png",
+                sizes: "16x16",
+                type: "image/png",
+            },
+            {
+                src: "/icons/favicon-32x32.png",
+                sizes: "32x32",
+                type: "image/png",
+            },
+            {
+                src: "/icons/icon-48x48.png",
+                sizes: "48x48",
+                type: "image/png",
+            },
+            {
+                src: "/icons/icon-64x64.png",
+                sizes: "64x64",
+                type: "image/png",
+            },
+            {
+                src: "/icons/shortcut-96x96.png",
+                sizes: "96x96",
+                type: "image/png",
+            },
+            {
+                src: "/icons/icon-128x128.png",
+                sizes: "128x128",
+                type: "image/png",
+            },
+            {
+                src: "/icons/icon-144x144.png",
+                sizes: "144x144",
+                type: "image/png",
+            },
+            {
+                src: "/icons/icon-152x152.png",
+                sizes: "152x152",
+                type: "image/png",
+            },
+            {
+                src: "/icons/icon-167x167.png",
+                sizes: "167x167",
+                type: "image/png",
+            },
+            {
+                src: "/icons/apple-touch-icon.png",
+                sizes: "180x180",
+                type: "image/png",
+            },
+            {
+                src: "/icons/android-chrome-192x192.png",
+                sizes: "192x192",
+                type: "image/png",
+            },
+            {
+                src: "/icons/icon-192x192.png",
+                sizes: "192x192",
+                type: "image/png",
+            },
+            {
+                src: "/icons/icon-256x256.png",
+                sizes: "256x256",
+                type: "image/png",
+            },
+            {
+                src: "/icons/icon-384x384.png",
+                sizes: "384x384",
+                type: "image/png",
+            },
+            {
+                src: "/icons/android-chrome-512x512.png",
+                sizes: "512x512",
+                type: "image/png",
+            },
+            {
+                src: "/icons/icon-512x512.png",
+                sizes: "512x512",
+                type: "image/png",
+            },
+            {
+                src: "/icons/icon-192x192-maskable.png",
+                sizes: "192x192",
+                type: "image/png",
+                purpose: "maskable",
+            },
+            {
+                src: "/icons/icon-512x512-maskable.png",
+                sizes: "512x512",
+                type: "image/png",
+                purpose: "maskable",
+            },
+        ],
     screenshots: [
-      {
-        src: "/pwa/web/Desk-01-Home Screen.png",
-        sizes: "1280x720",
-        type: "image/png",
-        form_factor: "wide",
-        label: "Home screen showing main navigation and featured content",
-      },
-      {
-        src: "/pwa/web/Desk-02-Product Listing.png",
-        sizes: "1280x720",
-        type: "image/png",
-        form_factor: "wide",
-        label: "Product listing page",
-      },
-      {
-        src: "/pwa/web/Desk-03-Product Details.png",
-        sizes: "1280x720",
-        type: "image/png",
-        form_factor: "wide",
-        label: "Product details page",
-      },
-      {
-        src: "/pwa/web/Desk-04-Wishlist.png",
-        sizes: "1280x720",
-        type: "image/png",
-        form_factor: "wide",
-        label: "Wishlist page",
-      },
-      {
-        src: "/pwa/web/Desk-05-Checkout.png",
-        sizes: "1280x720",
-        type: "image/png",
-        form_factor: "wide",
-        label: "Checkout page",
-      },
-      {
-        src: "/pwa/mobile/Mob-01-Home Screen.png",
-        sizes: "720x1280",
-        type: "image/png",
-        form_factor: "narrow",
-        label: "Mobile Home Screen",
-      },
-      {
-        src: "/pwa/mobile/Mob-02-Product Listing.png",
-        sizes: "720x1280",
-        type: "image/png",
-        form_factor: "narrow",
-        label: "Mobile Product Listing page",
-      },
-      {
-        src: "/pwa/mobile/Mob-03-Product Details.png",
-        sizes: "720x1280",
-        type: "image/png",
-        form_factor: "narrow",
-        label: "Mobile Product Details page",
-      },
-      {
-        src: "/pwa/mobile/Mob-04-Wishlist.png",
-        sizes: "720x1280",
-        type: "image/png",
-        form_factor: "narrow",
-        label: "Mobile Wishlist page",
-      },
-      {
-        src: "/pwa/mobile/Mob-05-Checkout.png",
-        sizes: "720x1280",
-        type: "image/png",
-        form_factor: "narrow",
-        label: "Mobile Checkout page",
-      },
-    ],
+            {
+                src: "/screenshots/screenshot-desktop-1.png",
+                sizes: "1920x1080",
+                type: "image/png",
+                form_factor: "wide",
+                label: "Sellex Back Office desktop",
+            },
+            {
+                src: "/screenshots/screenshot-desktop-2.png",
+                sizes: "1920x1080",
+                type: "image/png",
+                form_factor: "wide",
+                label: "Sellex Back Office desktop",
+            },
+            {
+                src: "/screenshots/screenshot-desktop-3.png",
+                sizes: "1920x1080",
+                type: "image/png",
+                form_factor: "wide",
+                label: "Sellex Back Office desktop",
+            },
+            {
+                src: "/screenshots/screenshot-desktop-4.png",
+                sizes: "1920x1080",
+                type: "image/png",
+                form_factor: "wide",
+                label: "Sellex Back Office desktop",
+            },
+            {
+                src: "/screenshots/screenshot-desktop-5.png",
+                sizes: "1920x1080",
+                type: "image/png",
+                form_factor: "wide",
+                label: "Sellex Back Office desktop",
+            },
+            {
+                src: "/screenshots/screenshot-mobile-1.png",
+                sizes: "1080x1920",
+                type: "image/png",
+                form_factor: "narrow",
+                label: "Sellex Back Office mobile",
+            },
+            {
+                src: "/screenshots/screenshot-mobile-2.png",
+                sizes: "1080x1920",
+                type: "image/png",
+                form_factor: "narrow",
+                label: "Sellex Back Office mobile",
+            },
+            {
+                src: "/screenshots/screenshot-mobile-3.png",
+                sizes: "1080x1920",
+                type: "image/png",
+                form_factor: "narrow",
+                label: "Sellex Back Office mobile",
+            },
+            {
+                src: "/screenshots/screenshot-mobile-4.png",
+                sizes: "1080x1920",
+                type: "image/png",
+                form_factor: "narrow",
+                label: "Sellex Back Office mobile",
+            },
+            {
+                src: "/screenshots/screenshot-mobile-5.png",
+                sizes: "1080x1920",
+                type: "image/png",
+                form_factor: "narrow",
+                label: "Sellex Back Office mobile",
+            },
+        ],
   }
 }
