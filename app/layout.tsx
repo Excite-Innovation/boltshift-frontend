@@ -20,19 +20,35 @@ export const metadata: Metadata = {
   ),
 
   title: {
-    default: "Boltshift",
-    template: "%s | Boltshift",
+    default: "Sellex Shopper",
+    template: "%s | Sellex Shopper",
   },
 
   description:
     "Modern e-commerce platform designed to help stores showcase, manage, and sell their products seamlessly.",
+
+  icons: {
+    apple: [
+      {
+        url: "/icons/apple-touch-icon.png",
+        sizes: "180x180",
+        type: "image/png",
+      },
+    ],
+  },
+
+  appleWebApp: {
+    capable: true,
+    title: "Sellex Shopper",
+    statusBarStyle: "default",
+  },
 
   openGraph: {
     url: "/",
     title: "Boltshift",
     description:
       "Modern e-commerce platform designed to help stores showcase, manage, and sell their products seamlessly.",
-    siteName: "Boltshift",
+    siteName: "Sellex Shopper",
     images: [
       {
         url: "/opengraph-image.png",
@@ -46,7 +62,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Boltshift",
+    title: "Sellex Shopper",
     description:
       "Modern e-commerce platform designed to help stores showcase, manage, and sell their products seamlessly.",
     images: ["/opengraph-image.png"],
