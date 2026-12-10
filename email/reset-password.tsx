@@ -34,7 +34,7 @@ export function ResetPasswordEmail({
   firstName = "",
   resetUrl = "/forgot-password",
   siteUrl = "http://localhost:3000",
-  supportEmail = "help@boltshift.com",
+  supportEmail = "help@sellexbiz.com",
   supportPhone = "+254 700 111 111",
   helpCenterUrl = "/help",
   companyAddress = "Block F Neema Court, Ngong Rd Nairobi",

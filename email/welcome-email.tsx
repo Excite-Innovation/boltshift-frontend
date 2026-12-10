@@ -63,7 +63,7 @@ export function WelcomeEmail({
   firstName = "",
   email,
   password = "",
-  supportEmail = "help@boltshift.com",
+  supportEmail = "help@sellexbiz.com",
   supportPhone = "+254 700 111 111",
   loginUrl = "/sign-in",
   shopUrl = "/catalog",
@@ -182,7 +182,7 @@ export function WelcomeEmail({
                   href={absoluteShopUrl}
                   style={{ color: "#344054", textDecoration: "underline" }}
                 >
-                  boltshift.com
+                  sellexbiz.com
                 </Link>{" "}
                 now and explore!
                 <br />
