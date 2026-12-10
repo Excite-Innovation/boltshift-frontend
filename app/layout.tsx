@@ -71,7 +71,7 @@ export const metadata: Metadata = {
 
 /* VIEWPORT CONFIGURATION */
 export const viewport = {
-  themeColor: "#F5F5F5",
+  themeColor: "#FFFFFF",
 };
 
 /* ROOT LAYOUT COMPONENT */
