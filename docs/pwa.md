@@ -4,7 +4,7 @@ This is the quick summary for Sellex Shopper's PWA setup.
 
 For the full implementation guide, see:
 
-- [`docs/pwa-and-push-implementation.md`](/home/denil/Boltshift/boltshift-frontend/docs/pwa-and-push-implementation.md)
+- [`docs/pwa-and-push-implementation.md`](/home/denil/Sellex/boltshift-frontend/docs/pwa-and-push-implementation.md)
 
 ## What It Includes
 

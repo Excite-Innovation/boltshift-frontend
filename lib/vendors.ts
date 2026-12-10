@@ -45,10 +45,10 @@ export const Vendors: Record<string, Vendor> = {
   },
 
   boltshift: {
-    id: "boltshift",
-    name: "Sellex Shopper",
-    icon: "/vendor-logos/Boltshift.svg",
-    alt: "Sellex Shopper logo",
+    id: "Sellex",
+    name: "Sellex",
+    icon: "https://res.cloudinary.com/e5qefmk6/image/upload/v1796923290/Sellex_Icon_White_njb1xy.svg",
+    alt: "Sellex logo",
   },
 
   "building-blocks": {
