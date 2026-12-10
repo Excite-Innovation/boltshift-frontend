@@ -18,7 +18,7 @@ const privacyPolicy: LegalDocument = {
   title: "Privacy Policy",
   effectiveDate: "Effective Date: Nov 26th, 2023",
   intro:
-    'This Privacy Policy describes how Boltshift ("we," "our," or "us") collects, uses, and discloses personal information that we obtain from visitors to our website boltshift.com (the "Site") and customers who purchase products or services through the Site. By accessing or using the Site, you agree to the terms of this Privacy Policy.',
+    'This Privacy Policy describes how Sellex ("we," "our," or "us") collects, uses, and discloses personal information that we obtain from visitors to our website boltshift.com (the "Site") and customers who purchase products or services through the Site. By accessing or using the Site, you agree to the terms of this Privacy Policy.',
   sections: [
     {
       title: "Information We Collect",
@@ -79,7 +79,7 @@ const termsAndConditions: LegalDocument = {
   title: "Terms & Conditions",
   effectiveDate: "Effective Date: Nov 26th, 2023",
   intro:
-    'Welcome to Boltshift ("we," "our," or "us"). Please read these terms and conditions ("Terms") carefully before using our website boltshift.com (the "Site"). By accessing or using the Site, you agree to be bound by these Terms.',
+    'Welcome to Sellex ("we," "our," or "us"). Please read these terms and conditions ("Terms") carefully before using our website boltshift.com (the "Site"). By accessing or using the Site, you agree to be bound by these Terms.',
   sections: [
     {
       title: "Use of the Site",
@@ -111,7 +111,7 @@ const termsAndConditions: LegalDocument = {
       title: "Intellectual Property",
       ordered: true,
       content: [
-        "Ownership: All content on the Site, including text, graphics, logos, images, and software, is the property of Boltshift or its licensors and is protected by copyright and other intellectual property laws.",
+        "Ownership: All content on the Site, including text, graphics, logos, images, and software, is the property of Sellex or its licensors and is protected by copyright and other intellectual property laws.",
         "License: You are granted a limited, non-exclusive, revocable license to access and use the Site for personal, non-commercial use. You may not reproduce, distribute, modify, create derivative works, or publicly display any portion of the Site without our prior written consent.",
       ],
     },

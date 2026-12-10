@@ -1,6 +1,6 @@
-# Boltshift Frontend
+# Sellex Shopper
 
-![Boltshift Preview](./app/opengraph-image.png)
+![Sellex Shopper Preview](./app/opengraph-image.png)
 
 # Features
 

@@ -15,16 +15,16 @@ export const metadata: Metadata = {
 
   openGraph: {
     url: "/wishlist",
-    title: "Wishlist | Boltshift",
+    title: "Wishlist | Sellex Shopper",
     description:
-      "Explore a wide range of products on Boltshift. Find the best deals across multiple categories.",
-    siteName: "Boltshift",
+      "Explore a wide range of products on Sellex. Find the best deals across multiple categories.",
+    siteName: "Sellex Shopper",
     images: [
       {
         url: "/opengraph-image.png",
         width: 7680,
         height: 4320,
-        alt: "Boltshift Wishlist",
+        alt: "Sellex Shopper Wishlist",
       },
     ],
     type: "website",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Wishlist | Boltshift",
+    title: "Wishlist | Sellex Shopper",
     description:
-      "Save products you love to your wishlist and revisit them anytime on Boltshift.",
+      "Save products you love to your wishlist and revisit them anytime on Sellex Shopper.",
     images: ["/opengraph-image.png"],
   },
 };

@@ -72,7 +72,7 @@ export const CustomMerchant: Story = {
       {
         ...paymentCardExamples[0],
         id: "boltshift-wallet",
-        brand: "Boltshift",
+        brand: "Sellex Shopper",
         backgroundColor: "#075e54",
         merchantName: "M-Pesa Global",
         number: "5188 9231 7740 1159",
@@ -82,7 +82,7 @@ export const CustomMerchant: Story = {
         id: "market-card",
         brand: "MarketPay",
         backgroundColor: "#6d28d9",
-        merchantName: "Boltshift",
+        merchantName: "Sellex",
         number: "4929 1804 5568 9072",
       },
     ],

@@ -20,7 +20,7 @@ export function EmailLogo({
   siteUrl = "http://localhost:3000",
   src = EMAIL_ASSETS.logo,
   href,
-  alt = "Boltshift",
+  alt = "Sellex Shopper",
   width = 180,
   height = 36,
   align = "center",

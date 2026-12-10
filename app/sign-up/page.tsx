@@ -5,7 +5,7 @@ import { SignUpMobile } from "@/components/auth/mobile/sign_up";
 
 export const metadata: Metadata = {
   title: "Create Account",
-  description: "Create your Boltshift account.",
+  description: "Create your Sellex Shopper account.",
 };
 
 export default function SignUpPage() {

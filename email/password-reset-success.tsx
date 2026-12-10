@@ -67,7 +67,7 @@ export function PasswordResetSuccessEmail({
   return (
     <Html lang="en">
       <Head />
-      <Preview>Your Boltshift password has been reset successfully.</Preview>
+      <Preview>Your Sellex Shopper password has been reset successfully.</Preview>
       <Body
         style={{
           margin: 0,
