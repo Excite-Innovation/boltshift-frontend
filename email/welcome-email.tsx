@@ -87,7 +87,7 @@ export function WelcomeEmail({
     <Html lang="en">
       <Head />
       <Preview>
-        Welcome to Boltshift, {firstName}. Your account is ready.
+        Welcome to Sellex, {firstName}. Your account is ready.
       </Preview>
       <Body
         style={{
@@ -125,7 +125,7 @@ export function WelcomeEmail({
                   ...wrapTextStyle,
                 }}
               >
-                Welcome to Boltshift - Let&apos;s Get Started!
+                Welcome to Sellex Shopper - Let&apos;s Get Started!
               </Heading>
 
               <Text
@@ -136,7 +136,7 @@ export function WelcomeEmail({
                   ...wrapTextStyle,
                 }}
               >
-                Welcome to Boltshift, {firstName}. We&apos;re excited to have
+                Welcome to Sellex Shopper, {firstName}. We&apos;re excited to have
                 you on board.
                 <br />
                 <br />
@@ -205,7 +205,7 @@ export function WelcomeEmail({
                 <br />
                 Best regards,
                 <br />
-                The Boltshift Team
+                The Sellex Team
                 <br />
                 <br />
                 P.S. Follow us on for updates and more.
@@ -265,7 +265,7 @@ export function WelcomeEmail({
                     ...wrapTextStyle,
                   }}
                 >
-                  Get the most of Boltshift by installing our free mobile app.
+                  Get the most of Sellex Shopper by installing our free mobile app.
                 </Text>
                 <Row width="auto" style={{ margin: "0 auto" }}>
                   <Column style={{ paddingRight: 10 }}>
@@ -285,7 +285,7 @@ export function WelcomeEmail({
                     ...wrapTextStyle,
                   }}
                 >
-                  Thank you for using Boltshift. We appreciate your trust in us
+                  Thank you for using Sellex Shopper. We appreciate your trust in us
                   and are committed to providing you with a secure and reliable
                   experience.
                 </Text>

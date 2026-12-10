@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 export const metadata: Metadata = {
   title: "Offline",
   description:
-    "Boltshift is currently offline. Cached pages and locally saved items are still available.",
+    "Sellex Shopper is currently offline. Cached pages and locally saved items are still available.",
 };
 
 export default function OfflinePage() {
@@ -24,12 +24,12 @@ export default function OfflinePage() {
               Offline mode
             </p>
             <h1 className="mt-2 font-heading text-3xl text-foreground">
-              You’re temporarily offline.
+              You're temporarily offline.
             </h1>
             <p className="mt-3 text-sm leading-6 text-muted-foreground">
               You can still browse cached content, revisit your cart, and keep
               shopping items saved on this device. Once your connection is back,
-              Boltshift will refresh the cached shell automatically.
+              Sellex Shopper will refresh the cached shell automatically.
             </p>
 
             <div className="mt-6 flex flex-wrap gap-3">

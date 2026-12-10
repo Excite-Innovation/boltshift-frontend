@@ -1,6 +1,6 @@
 # PWA Overview
 
-This is the quick summary for Boltshift’s PWA setup.
+This is the quick summary for Sellex Shopper's PWA setup.
 
 For the full implementation guide, see:
 

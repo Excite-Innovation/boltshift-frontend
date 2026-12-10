@@ -4,7 +4,7 @@ import { TermsAndPrivacy } from "@/components/terms-and-privacy/terms-and-privac
 
 export const metadata: Metadata = {
   title: "Terms & Privacy",
-  description: "Read Boltshift's terms and privacy policy.",
+  description: "Read Sellex Shopper's terms and privacy policy.",
 };
 
 export default function TermsAndPrivacyPage() {

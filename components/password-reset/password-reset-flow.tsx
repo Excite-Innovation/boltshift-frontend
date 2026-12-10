@@ -62,7 +62,7 @@ function PasswordResetSidebar({ step }: { step: PasswordResetStep }) {
       <Link href="/" transitionTypes={["cross-fade"]} className="inline-flex items-center gap-3">
         <Logomark className="size-10" aria-hidden="true" />
         <Logotype className="h-6 w-28" aria-hidden="true" />
-        <span className="sr-only">Boltshift home</span>
+        <span className="sr-only">Sellex Shopper home</span>
       </Link>
 
       <div className="grid gap-8">

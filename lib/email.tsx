@@ -22,11 +22,11 @@ export type PasswordResetSuccessEmailInput = {
   email: string
 }
 
-export const WELCOME_EMAIL_SUBJECT = "Welcome to Boltshift - Let's Get Started!"
+export const WELCOME_EMAIL_SUBJECT = "Welcome to Sellex - Let's Get Started!"
 export const RESET_PASSWORD_EMAIL_SUBJECT =
-  "Password Reset Instructions - Boltshift"
+  "Password Reset Instructions - Sellex Shopper"
 export const PASSWORD_RESET_SUCCESS_EMAIL_SUBJECT =
-  "Password Successfully Reset - Boltshift"
+  "Password Successfully Reset - Sellex Shopper"
 
 function getResendClient() {
   const apiKey = process.env.RESEND_API_KEY
@@ -81,7 +81,7 @@ export async function sendWelcomeEmail(input: WelcomeEmailInput) {
   const { html, text, siteUrl } = await renderWelcomeEmail(input)
   const resend = getResendClient()
   const from =
-    process.env.RESEND_FROM_EMAIL ?? "Boltshift <onboarding@resend.dev>"
+    process.env.RESEND_FROM_EMAIL ?? "Sellex Shopper <onboarding@resend.dev>"
 
   const { data, error } = await resend.emails.send({
     from,
@@ -127,7 +127,7 @@ export async function sendPasswordResetEmail(input: ResetPasswordEmailInput) {
   const { html, text, siteUrl } = await renderPasswordResetEmail(input)
   const resend = getResendClient()
   const from =
-    process.env.RESEND_FROM_EMAIL ?? "Boltshift <onboarding@resend.dev>"
+    process.env.RESEND_FROM_EMAIL ?? "Sellex Shopper <onboarding@resend.dev>"
 
   const { data, error } = await resend.emails.send({
     from,
@@ -175,7 +175,7 @@ export async function sendPasswordResetSuccessEmail(
   const { html, text, siteUrl } = await renderPasswordResetSuccessEmail(input)
   const resend = getResendClient()
   const from =
-    process.env.RESEND_FROM_EMAIL ?? "Boltshift <onboarding@resend.dev>"
+    process.env.RESEND_FROM_EMAIL ?? "Sellex Shopper <onboarding@resend.dev>"
 
   const { data, error } = await resend.emails.send({
     from,

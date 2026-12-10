@@ -4,7 +4,7 @@ import { PasswordResetFlow } from "@/components/password-reset/password-reset-fl
 
 export const metadata: Metadata = {
   title: "Forgot Password",
-  description: "Request a password reset for your Boltshift account.",
+  description: "Request a password reset for your Sellex account.",
 };
 
 type ForgotPasswordPageProps = {

@@ -184,8 +184,8 @@ self.addEventListener("message", (event) => {
 
 self.addEventListener("push", (event) => {
   const fallbackData = {
-    title: "Boltshift",
-    body: "You have a new update from Boltshift.",
+    title: "Sellex Shopper",
+    body: "You have a new update from Sellex Shopper.",
     icon: "/icons/standard/icon-192x192.png",
     badge: "/icons/standard/icon-192x192.png",
     url: "/",

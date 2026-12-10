@@ -51,7 +51,7 @@ export function EmailFooter({
   brandHref,
   supportEmail,
   supportPhone,
-  companyName = "Boltshift",
+  companyName = "Sellex",
   companyAddress,
   copyrightText,
   socialLinks,

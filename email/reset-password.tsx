@@ -51,7 +51,7 @@ export function ResetPasswordEmail({
     <Html lang="en">
       <Head />
       <Preview>
-        Password reset instructions for your Boltshift account.
+        Password reset instructions for your Sellex Shopper account.
       </Preview>
       <Body
         style={{
@@ -175,7 +175,7 @@ export function ResetPasswordEmail({
               >
                 Thanks,
                 <br />
-                Boltshift Team
+                Sellex Team
               </Text>
 
               <Text
@@ -200,7 +200,7 @@ export function ResetPasswordEmail({
                   ...wrapTextStyle,
                 }}
               >
-                Thank you for using Boltshift. If you need further assistance,
+                Thank you for using Sellex Shopper. If you need further assistance,
                 please contact our support team at{" "}
                 <Link
                   href={`mailto:${supportEmail}`}
