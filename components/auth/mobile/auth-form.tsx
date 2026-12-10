@@ -56,7 +56,7 @@ export function AuthLayout({
             className="h-5.5 w-28.5 md:h-[27.8px] md:w-[144.94px]"
             aria-hidden="true"
           />
-          <span className="sr-only">Boltshift home</span>
+          <span className="sr-only">Sellex Shopper home</span>
         </Link>
 
         <div className="flex flex-col gap-6">

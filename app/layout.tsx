@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     url: "/",
-    title: "Boltshift",
+    title: "Sellex Shopper",
     description:
       "Modern e-commerce platform designed to help stores showcase, manage, and sell their products seamlessly.",
     siteName: "Sellex Shopper",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image.png",
         width: 7680,
         height: 4320,
-        alt: "Boltshift",
+        alt: "Sellex Shopper",
       },
     ],
     type: "website",
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
 
 /* VIEWPORT CONFIGURATION */
 export const viewport = {
-  themeColor: "#F5F5F5",
+  themeColor: "#FFFFFF",
 };
 
 /* ROOT LAYOUT COMPONENT */

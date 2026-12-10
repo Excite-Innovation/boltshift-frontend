@@ -5,7 +5,7 @@ import { SignInMobile } from "@/components/auth/mobile/sign_in";
 
 export const metadata: Metadata = {
   title: "Sign In",
-  description: "Sign in to your Boltshift account.",
+  description: "Sign in to your Sellex Shopper account.",
 };
 
 export default function SignInPage() {

@@ -15,16 +15,16 @@ export const metadata: Metadata = {
 
   openGraph: {
     url: "/account",
-    title: "Account | Boltshift",
+    title: "Account | Sellex Shopper",
     description:
-      "Explore a wide range of products on Boltshift. Find the best deals across multiple categories.",
-    siteName: "Boltshift",
+      "Explore a wide range of products on Sellex. Find the best deals across multiple categories.",
+    siteName: "Sellex Shopper",
     images: [
       {
         url: "/opengraph-image.png",
         width: 7680,
         height: 4320,
-        alt: "Boltshift Catalog",
+        alt: "Sellex Shopper Catalog",
       },
     ],
     type: "website",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Account | Boltshift",
+    title: "Account | Sellex Shopper",
     description:
-      "Browse products across categories on Boltshift and find what you need.",
+      "Browse products across categories on Sellex and find what you need.",
     images: ["/opengraph-image.png"],
   },
 };

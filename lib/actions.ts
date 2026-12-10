@@ -38,7 +38,7 @@ export async function unsubscribeUser() {
 
 export async function sendNotification(
   sub: PushSubscription,
-  message = "This is a test notification from Boltshift.",
+  message = "This is a test notification from Sellex.",
 ) {
   if (!sub) {
     throw new Error("No subscription available");

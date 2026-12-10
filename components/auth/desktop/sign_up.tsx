@@ -97,7 +97,7 @@ function DesktopAuthPanel() {
           >
             <Logomark className="size-11" aria-hidden="true" />
             <Logotype className="h-6 w-32" aria-hidden="true" />
-            <span className="sr-only">Boltshift home</span>
+            <span className="sr-only">Sellex Shopper home</span>
           </Link>
         </div>
 

@@ -10,19 +10,19 @@ export const metadata: Metadata = {
   title: "Checkout",
 
   description:
-    "Complete your Boltshift order with delivery and payment details.",
+    "Complete your Sellex order with delivery and payment details.",
 
   openGraph: {
     url: "/checkout",
-    title: "Checkout | Boltshift",
-    description: "Complete your Boltshift order securely.",
-    siteName: "Boltshift",
+    title: "Checkout | Sellex Shopper",
+    description: "Complete your Sellex Shopper order securely.",
+    siteName: "Sellex Shopper",
     images: [
       {
         url: "/opengraph-image.png",
         width: 7680,
         height: 4320,
-        alt: "Boltshift Checkout",
+        alt: "Sellex Checkout",
       },
     ],
     type: "website",
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Checkout | Boltshift",
-    description: "Complete your Boltshift order on Boltshift.",
+    title: "Checkout | Sellex Shopper",
+    description: "Complete your Sellex order on Sellex.",
     images: ["/opengraph-image.png"],
   },
 };
