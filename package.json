@@ -1,5 +1,5 @@
 {
-  "name": "boltshift-frontend",
+  "name": "sellex-shopper",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "docker": "docker build -t boltshift-frontend . && docker run -p 3000:3000 boltshift-frontend",
+    "docker": "docker build -t sellex-shopper . && docker run -p 3000:3000 sellex-shopper",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "email:dev": "email dev --dir email"

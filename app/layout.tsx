@@ -52,8 +52,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/opengraph-image.png",
-        width: 7680,
-        height: 4320,
+        width: 1248,
+        height: 702,
         alt: "Sellex Shopper",
       },
     ],

@@ -17,41 +17,41 @@ The install experience is intentionally separate from push permissions:
 
 ## Main Files
 
-- [`app/manifest.ts`](/home/denil/Sellex/boltshift-frontend/app/manifest.ts)
+- [`app/manifest.ts`](/home/denil/Sellex/sellex-shopper/app/manifest.ts)
   - Defines the PWA manifest metadata.
   - Sets the app name, scope, start URL, icons, screenshots, and display mode.
 
-- [`app/layout.tsx`](/home/denil/Sellex/boltshift-frontend/app/layout.tsx)
+- [`app/layout.tsx`](/home/denil/Sellex/sellex-shopper/app/layout.tsx)
   - Mounts the global install prompt.
   - Ensures the PWA UI is available across the app.
 
-- [`components/install-prompt.tsx`](/home/denil/Sellex/boltshift-frontend/components/install-prompt.tsx)
+- [`components/install-prompt.tsx`](/home/denil/Sellex/sellex-shopper/components/install-prompt.tsx)
   - Listens for the browser install prompt.
   - Shows a single install button plus a dismiss button.
   - Persists dismissal in `localStorage`.
 
-- [`components/notification/notification-drawer.tsx`](/home/denil/Sellex/boltshift-frontend/components/notification/notification-drawer.tsx)
+- [`components/notification/notification-drawer.tsx`](/home/denil/Sellex/sellex-shopper/components/notification/notification-drawer.tsx)
   - Hosts the push permission control.
   - Keeps push opt-in inside the notifications UI rather than the install popup.
 
-- [`components/push-notification-manager.tsx`](/home/denil/Sellex/boltshift-frontend/components/push-notification-manager.tsx)
+- [`components/push-notification-manager.tsx`](/home/denil/Sellex/sellex-shopper/components/push-notification-manager.tsx)
   - Requests notification permission from the browser or system.
   - Registers the service worker.
   - Subscribes and unsubscribes the user from push.
 
-- [`public/sw.js`](/home/denil/Sellex/boltshift-frontend/public/sw.js)
+- [`public/sw.js`](/home/denil/Sellex/sellex-shopper/public/sw.js)
   - Implements caching, offline navigation handling, and push notification click behavior.
 
-- [`lib/actions.ts`](/home/denil/Sellex/boltshift-frontend/lib/actions.ts)
+- [`lib/actions.ts`](/home/denil/Sellex/sellex-shopper/lib/actions.ts)
   - Stores the current push subscription in memory.
   - Sends test notifications through `web-push`.
 
-- [`scripts/dev-pwa.sh`](/home/denil/Sellex/boltshift-frontend/scripts/dev-pwa.sh)
+- [`scripts/dev-pwa.sh`](/home/denil/Sellex/sellex-shopper/scripts/dev-pwa.sh)
   - Starts local development.
   - Defaults to plain HTTP for easier service worker registration.
   - Supports opt-in HTTPS through `USE_HTTPS=true`.
 
-- [`next.config.ts`](/home/denil/Sellex/boltshift-frontend/next.config.ts)
+- [`next.config.ts`](/home/denil/Sellex/sellex-shopper/next.config.ts)
   - Sets cache-control headers for `/sw.js`.
   - Prevents the browser from holding on to stale service worker code.
 
@@ -142,7 +142,7 @@ The push flow is not production-complete yet.
 
 Current limitation:
 
-- [`lib/actions.ts`](/home/denil/Sellex/boltshift-frontend/lib/actions.ts) keeps the push subscription in a module-level variable.
+- [`lib/actions.ts`](/home/denil/Sellex/sellex-shopper/lib/actions.ts) keeps the push subscription in a module-level variable.
 - That means the subscription is lost when the server restarts.
 - It also does not scale to multiple instances or users.
 
