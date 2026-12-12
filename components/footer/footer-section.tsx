@@ -1,6 +1,6 @@
 "use client";
 
-import { Logo } from "@/components/brand/logo";
+import { Logo } from "@/components/logo";
 import {
   FaDribbble,
   FaInstagram,

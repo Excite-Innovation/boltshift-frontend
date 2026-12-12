@@ -1,6 +1,6 @@
 "use client";
 
-import { Logo } from "@/components/brand/logo";
+import { Logo } from "@/components/logo";
 import { MegaMenu } from "@/components/navigation/mega-menu";
 import { NavbarSearch } from "@/components/navigation/navbar-search";
 import { ListFilter } from "lucide-react";
