@@ -94,7 +94,7 @@ export function NavbarSearch() {
       onSubmit={handleSubmit}
       onKeyDown={handleKeyDown}
       role="search"
-      className="relative w-full max-w-250.5"
+      className="relative w-full max-w-none"
     >
       <Field orientation="horizontal" className="h-12 flex">
         <label htmlFor={id} className="sr-only">
