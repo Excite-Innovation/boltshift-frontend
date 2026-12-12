@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Logo } from "@/components/logo";
@@ -32,7 +33,6 @@ const links = [
   "Resources",
 ];
 
-// External profiles are centralized so icon rendering stays declarative.
 const socialLinks = {
   dribbble: "",
   instagram: "https://www.instagram.com/excitecompany",
@@ -45,8 +45,8 @@ const socialLinks = {
 export function Footer() {
   return (
     <div className="w-full pb-12 flex flex-col gap-8">
-      {/* Brand + app distribution CTA. */}
-      <div className="pt-4 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+      {/* Brand + app distribution CTA */}
+      <div className="pt-4 flex flex-row items-center justify-between gap-4">
         <Logo />
         <MobileAppButtons />
       </div>
@@ -64,7 +64,7 @@ export function Footer() {
           ))}
         </div>
 
-        {/* Icon row intentionally uses direct links to avoid extra abstraction around simple external targets. */}
+        {/* Social links */}
         <div className="h-6 flex gap-6 justify-center">
           <SocialIconButton
             href={socialLinks.dribbble}
@@ -81,7 +81,7 @@ export function Footer() {
           <SocialIconButton
             href={socialLinks.linkedin}
             icon={<FaLinkedin className="text-2xl" />}
-            label="Linkedin icon"
+            label="LinkedIn icon"
           />
 
           <SocialIconButton
@@ -103,10 +103,11 @@ export function Footer() {
           />
         </div>
       </div>
+
       <div className="pt-4 border-t border-border text-muted-foreground">
         <p className="text-xs text-center">
           © 2010 - {getCurrentYear()} Paul Mbingu and/or Excite! Innovation
-          Company. All rights reserved. All other trademarks, service marks, and
+          Limited. All rights reserved. All other trademarks, service marks, and
           company names are the property of their respective owners.{" "}
           <Link
             href="https://www.linkedin.com/company/exciteinnovation"
@@ -114,11 +115,11 @@ export function Footer() {
             rel="noopener noreferrer"
             className="font-semibold transition-colors hover:text-foreground"
           >
-            Excite! Innovation Company
-          </Link> is a
-          Premier Digital Product Innovation Company that specializes in UIUX
-          Research, Design & Software Engineering. Boltshift is an intellectual
-          property designed & built by{" "}
+            Excite! Innovation Limited
+          </Link>{" "}
+          is a Premier Digital Product Innovation Company that specializes in
+          UIUX Research, Design & Software Engineering. Sellex Commerce is an
+          intellectual property designed & built by{" "}
           <Link
             href="https://www.linkedin.com/in/paulxmbingu/"
             target="_blank"
@@ -126,8 +127,8 @@ export function Footer() {
             className="font-semibold transition-colors hover:text-foreground"
           >
             Paul Mbingu
-          </Link> for Excite!
-          Innovation Company. Special thanks to{" "}
+          </Link>{" "}
+          for Excite! Innovation Limited. Special thanks to{" "}
           <Link
             href="https://www.linkedin.com/in/denil-anyonyi/"
             target="_blank"
@@ -175,7 +176,7 @@ export const MobileAppButtons = () => {
   const GOOGLE_PLAY_URL = "https://play.google.com/store/apps";
 
   return (
-    <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:justify-end">
+    <div className="flex flex-col gap-2 shrink-0">
       <AppStoreButton
         size="md"
         href={APP_STORE_URL}
@@ -198,13 +199,13 @@ type SocialIconButtonProps = {
   label?: string;
 };
 
-// Social icons reusable component
 function SocialIconButton({
   href,
   icon,
   label = "social link",
 }: SocialIconButtonProps) {
   const handleClick = () => {
+    if (!href) return;
     window.open(href, "_blank", "noopener,noreferrer");
   };
 
@@ -214,7 +215,6 @@ function SocialIconButton({
       size="icon"
       onClick={handleClick}
       aria-label={label}
-      asChild
       className="w-6 h-6 text-muted-foreground hover:text-foreground hover:cursor-pointer"
     >
       {icon}
